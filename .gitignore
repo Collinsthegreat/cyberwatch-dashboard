@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+.DS_Store
+Thumbs.db
+
+# Existing local folders outside the CyberWatch submission.
+ai-page-summarizer/
+habit_tracker_PWA_3/
+hng14_frontend_1b/
+hng14_frontend_2/
+whisperbox-e2ee/
+terminal-portfolio/
